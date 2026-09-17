@@ -112,6 +112,3 @@ Power BI dashboards, built on the cleaned banking dataset and DAX measures above
 - **Jupyter Notebook**
 
 
-## Author
-
-Created as part of a data analytics portfolio project on banking risk analysis.
