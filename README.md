@@ -14,23 +14,7 @@ A Power BI dashboard was built on top of the cleaned banking dataset to help dec
 
 ---
 
-## Repository Structure
 
-```
-├── datasets/
-│   ├── banking-clients.csv          # Core client-banking fact table (3000 clients)
-│   ├── banking-realtionships.csv    # Banking Relationship dimension (Retail, Institutional, Private Bank, Commercial)
-│   ├── gender.csv                   # Gender dimension
-│   └── investment-advisiors.csv     # Investment Advisor dimension
-├── clients.csv                      # Gender lookup (duplicate of datasets/gender.csv)
-├── db_creation.sql                  # MySQL script to create the banking_case database
-├── BankEDA.ipynb                    # Python EDA notebook (Pandas/Seaborn/Matplotlib)
-├── Banking Dashboard.pbix           # Power BI dashboard file
-├── Banking Report.docx              # Written project report (problem statement, DAX measures, conclusion)
-├── Banking.pptx                     # Presentation summarizing KPIs and results
-├── Designs.pptx                     # Dashboard design drafts/mockups
-└── README.md
-```
 
 ## Dataset
 
